@@ -6,6 +6,7 @@
       homestack = {
         includes = [
           aspects.server
+          aspects.homeassistant-server
         ];
 
         nixos = {
