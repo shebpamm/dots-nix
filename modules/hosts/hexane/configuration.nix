@@ -12,6 +12,7 @@
           aspects.autorandr
           aspects.wsone
           aspects.work
+          aspects.cloudflare-one
 
           aspects.river
         ];
