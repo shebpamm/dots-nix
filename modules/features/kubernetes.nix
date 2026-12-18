@@ -21,6 +21,7 @@
               talosctl
               k9s
               kfilt
+              kubelogin-oidc
             ];
           };
       };
