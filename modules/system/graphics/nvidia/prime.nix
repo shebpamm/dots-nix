@@ -13,8 +13,9 @@
               modesetting.enable = true;
               open = false;
               prime = {
-                sync.enable = true;
-                offload.enable = false;
+                sync.enable = false;
+                offload.enable = true;
+                offload.enableOffloadCmd = true;
               };
 
             };
