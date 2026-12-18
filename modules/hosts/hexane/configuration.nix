@@ -12,6 +12,8 @@
           aspects.autorandr
           aspects.wsone
           aspects.work
+
+          aspects.river
         ];
       };
     };
