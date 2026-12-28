@@ -24,6 +24,21 @@ awful.mouse.append_global_mousebindings {
 
 -- General Utilities
 awful.keyboard.append_global_keybindings {
+  awful.key({}, "F24", function()
+    local overlay_windows = {}
+    local hide_overlay = false
+
+    for _, c in ipairs(client.get()) do
+      if c.keybard_overlay then
+        overlay_windows[#overlay_windows + 1] = c
+        hide_overlay = hide_overlay or not c.hidden
+      end
+    end
+
+    for _, c in ipairs(overlay_windows) do
+      c.hidden = hide_overlay
+    end
+  end, { description = "toggle Keybard Overlay", group = "launcher" }),
   awful.key({}, "Print", function()
     awful.spawn "scr screen"
   end),
@@ -320,7 +335,9 @@ end)
 client.connect_signal("request::default_keybindings", function()
   awful.keyboard.append_client_keybindings {
     awful.key({ modkey }, "f", function(c)
-      awful.titlebar.show(c)
+      if not c.titlebar_disabled then
+        awful.titlebar.show(c)
+      end
       c.fullscreen = not c.fullscreen
       c:raise()
     end, {

@@ -58,6 +58,22 @@ ruled.client.connect_signal("request::rules", function()
   }
 
   ruled.client.append_rule {
+    id = "keybard-overlay",
+    rule_every = {
+      class = { "^Keybard Host$" },
+      name = { "^Keybard · Overlay$", "^Keybard · Overlay controls$" },
+    },
+    properties = {
+      keybard_overlay = true,
+      floating = true,
+      border_width = 0,
+      ontop = true,
+      titlebars_enabled = false,
+      titlebar_disabled = true,
+    },
+  }
+
+  ruled.client.append_rule {
     id = "vncviewer",
     rule_any = { class = { "Vncviewer" } },
     properties = {
