@@ -11,7 +11,7 @@
               enable = true;
               package = pkgs.picom;
 
-              shadow = true;
+              shadow = false;
               shadowOpacity = 0.4;
               shadowOffsets = [
                 (-5)
@@ -28,7 +28,7 @@
                 "_GTK_FRAME_EXTENTS@:c"
               ];
 
-              fade = true;
+              fade = false;
               fadeDelta = 3;
               fadeSteps = [
                 0.03
@@ -51,7 +51,7 @@
                 animation-force-steps = false;
 
                 shadow-radius = 16;
-                corner-radius = 20;
+                corner-radius = 0;
                 rounded-corners-exclude = [
                   "window_type = 'dock'"
                   "window_type = 'desktop'"
