@@ -63,6 +63,7 @@
           aspects.terraform
           aspects.picom
           aspects.svalboard
+          aspects.pls
         ];
 
         nixos =

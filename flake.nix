@@ -31,6 +31,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nixpkgs-polkit-pin.url = "github:NixOS/nixpkgs/88d3861acdd3d2f0e361767018218e51810df8a1";
+    pls.url = "github:shebpamm/pls";
     sheb-icons = {
       url = "github:shebpamm/icons";
       inputs.nixpkgs.follows = "nixpkgs";
